@@ -1,0 +1,14 @@
+parameters:
+  http.response.debug_cacheability_headers: true
+
+  cors.config:
+    enabled: true
+    allowedHeaders: ['*']
+    allowedMethods: ['GET', 'POST', 'PATCH', 'DELETE', 'OPTIONS']
+    allowedOrigins: ['http://localhost:3000']
+    exposedHeaders: ['Content-Type', 'X-CSRF-Token']
+    maxAge: 1000
+    supportsCredentials: true
+
+services:
+  # service definitions...

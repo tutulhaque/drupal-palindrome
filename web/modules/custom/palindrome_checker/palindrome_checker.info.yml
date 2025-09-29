@@ -1,0 +1,6 @@
+name: 'Palindrome Checker'
+type: module
+description: 'Simple module that provides a form to check whether a string is a palindrome.'
+package: Custom
+core_version_requirement: ^11
+version: 1.0.0
